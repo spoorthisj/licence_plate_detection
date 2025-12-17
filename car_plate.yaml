@@ -1,0 +1,7 @@
+
+path: /content/dl_proj/data
+train: images
+val: images
+
+names:
+  0: license_plate

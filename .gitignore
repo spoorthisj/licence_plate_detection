@@ -1,0 +1,17 @@
+# Datasets
+images/
+labels/
+annotations/
+*.zip
+
+# YOLO outputs
+runs/
+
+# Model weights
+*.pt
+
+# Secrets
+kaggle.json
+
+# Cache
+*.cache
